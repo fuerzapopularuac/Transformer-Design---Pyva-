@@ -1,0 +1,8 @@
+{
+  "name": "Pyva",
+  "description": "Traductor de código de Python a Java de alto rendimiento utilizando un modelo Transformer. Grupo: Fuerza Popular | Universidad Andina del Cusco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
